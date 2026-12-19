@@ -418,7 +418,7 @@ create_compose_project() {
   cat > "${COMPOSE_FILE}" <<EOF
 services:
   3x-ui:
-    image: ghcr.io/mhsanaei/3x-ui:v3.7.0
+    image: ghcr.io/mhsanaei/3x-ui:latest
     container_name: 3x-ui
     hostname: 3x-ui
     volumes:
